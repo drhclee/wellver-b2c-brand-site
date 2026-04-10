@@ -1,0 +1,46 @@
+{
+  "version": "2.0",
+  "lastUpdated": "2026-04-10T02:19:52.483Z",
+  "activeFeatures": {},
+  "primaryFeature": null,
+  "archivedFeatures": {},
+  "pipeline": {
+    "currentPhase": 1,
+    "level": "Starter",
+    "phaseHistory": []
+  },
+  "session": {
+    "startedAt": "2026-04-09T06:20:21.150Z",
+    "onboardingCompleted": false,
+    "lastActivity": "2026-04-10T02:17:04.391Z"
+  },
+  "history": [
+    {
+      "timestamp": "2026-04-09T06:44:42.040Z",
+      "action": "session_end",
+      "feature": null,
+      "details": "Session ended"
+    },
+    {
+      "timestamp": "2026-04-09T06:44:42.108Z",
+      "action": "session_end",
+      "feature": null,
+      "details": "Session ended"
+    },
+    {
+      "timestamp": "2026-04-10T02:17:04.321Z",
+      "action": "session_end",
+      "feature": null,
+      "details": "Session ended"
+    },
+    {
+      "timestamp": "2026-04-10T02:17:04.392Z",
+      "action": "session_end",
+      "feature": null,
+      "details": "Session ended"
+    }
+  ],
+  "_snapshotTimestamp": "2026-04-10T02:21:08.657Z",
+  "_reason": "pre-compress",
+  "_jitPartial": false
+}
